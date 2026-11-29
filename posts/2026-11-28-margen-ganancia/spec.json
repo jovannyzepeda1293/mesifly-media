@@ -1,0 +1,79 @@
+{
+  "article_slug": "margen-de-ganancia-de-un-restaurante",
+  "article_url": "https://blog.mesifly.com/margen-de-ganancia-de-un-restaurante/",
+  "video_name": "margen-ganancia-short.mp4",
+  "music": "dia-soleado",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "MARGEN DE GANANCIA",
+      "title": "¿Cuánto te queda de cada venta?",
+      "body": "5 claves para calcular tu margen y subirlo sin vender más horas.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "TIP 1 DE 5",
+      "title": "Bruto no es neto",
+      "body": [
+        "Bruto: ventas menos comida.",
+        "Neto: lo que queda tras todo.",
+        "El neto paga tu sueldo."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "TIP 2 DE 5",
+      "title": "Conoce lo normal",
+      "body": [
+        "Servicio completo: 3 % a 5 %.",
+        "Comida rápida: 6 % a 9 %.",
+        "Arriba de 10 % es muy bueno."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "TIP 3 DE 5",
+      "title": "Vigila tu prime cost",
+      "body": [
+        "Comida + mano de obra.",
+        "Meta: 65 % o menos.",
+        "Comida sana: 28 % a 35 %."
+      ],
+      "example": "Ejemplo: $6,400 + $6,600\nde $20,000 en ventas = 65 %"
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "TIP 4 DE 5",
+      "title": "Margen no es markup",
+      "body": [
+        "Margen: sobre el precio.",
+        "Markup: sobre el costo.",
+        "Vender al doble = 50 % margen."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "TIP 5 DE 5",
+      "title": "Mueve varios puntos",
+      "body": [
+        "Comida de 32 % a 30 %.",
+        "Ticket promedio 5 % más.",
+        "Pequeños cambios pesan mucho."
+      ],
+      "example": "Ejemplo: ganancia de $1,600\na $2,580 al mes = 61 % más"
+    },
+    {
+      "type": "cta",
+      "title": "Sube tu ticket desde el menú",
+      "body": "Con Mesifly tu menú digital vive en un link y QR: cambias precios y fotos al instante y ves tus productos más pedidos. Sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
