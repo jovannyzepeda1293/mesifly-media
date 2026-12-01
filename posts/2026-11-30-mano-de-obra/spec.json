@@ -1,0 +1,79 @@
+{
+  "article_slug": "costo-de-mano-de-obra-en-un-restaurante",
+  "article_url": "https://blog.mesifly.com/costo-de-mano-de-obra-en-un-restaurante/",
+  "video_name": "mano-de-obra-short.mp4",
+  "music": "buen-dia",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "COSTO DE MANO DE OBRA",
+      "title": "¿Tu personal se come tus ventas?",
+      "body": "5 claves para calcularlo bien y bajarlo sin empeorar el servicio.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "TIP 1 DE 5",
+      "title": "No es solo el sueldo",
+      "body": [
+        "Suma horas extra y bonos.",
+        "Prestaciones e impuestos.",
+        "Comidas y uniformes."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "TIP 2 DE 5",
+      "title": "Saca tu porcentaje",
+      "body": [
+        "Mano de obra ÷ ventas × 100.",
+        "Mismo periodo para ambos.",
+        "Referencia: 25 % a 35 %."
+      ],
+      "example": "Ejemplo: $3,875 de personal\nentre $12,000 de ventas = 32 %"
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "TIP 3 DE 5",
+      "title": "Cuenta tu sueldo",
+      "body": [
+        "Si trabajas ahí, también cuesta.",
+        "Ponte un sueldo de mercado.",
+        "Si no alcanza, no es rentable."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "TIP 4 DE 5",
+      "title": "Vigila el costo primo",
+      "body": [
+        "Mano de obra + insumos.",
+        "Meta: 60 % a 65 % o menos.",
+        "Arriba de 65 % queda poco."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "TIP 5 DE 5",
+      "title": "Ventas por hora",
+      "body": [
+        "Ventas ÷ horas pagadas.",
+        "Te dice qué turno sobra.",
+        "Ajusta primero horas flojas."
+      ],
+      "example": "Ejemplo: $12,000 ÷ 1,031 horas\n= $11.64 por hora trabajada"
+    },
+    {
+      "type": "cta",
+      "title": "Menos tiempo apuntando pedidos",
+      "body": "Con Mesifly tus clientes piden solos desde un menú en link y QR, y el pedido llega al instante a Telegram. Tu equipo se dedica a cocinar y atender.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
