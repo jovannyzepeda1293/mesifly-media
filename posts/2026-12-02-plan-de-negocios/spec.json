@@ -1,0 +1,79 @@
+{
+  "article_slug": "plan-de-negocios-para-un-restaurante",
+  "article_url": "https://blog.mesifly.com/plan-de-negocios-para-un-restaurante/",
+  "video_name": "plan-de-negocios-short.mp4",
+  "music": "paso-firme",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "PLAN DE NEGOCIOS",
+      "title": "¿Tu restaurante va a dar dinero?",
+      "body": "5 pasos para saberlo con números antes de invertir.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Elige el formato",
+      "body": [
+        "Con ahorros: una página.",
+        "Con préstamo: plan completo.",
+        "Empieza corto y crece."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Calcula la inversión",
+      "body": [
+        "Local, equipo y permisos.",
+        "Suma 10 % de imprevistos.",
+        "Más 3 a 6 meses de fijos."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Proyecta tus ventas",
+      "body": [
+        "Ticket × clientes × días.",
+        "Sé conservador al inicio.",
+        "Cuenta gente frente al local."
+      ],
+      "example": "Ejemplo: $8 × 90 clientes\n× 26 días = $18,720 al mes"
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Saca tu equilibrio",
+      "body": [
+        "Fijos ÷ margen de contribución.",
+        "Pásalo a clientes por día.",
+        "Si no llegas, ajusta algo."
+      ],
+      "example": "Ejemplo: $9,200 ÷ 0.64\n= $14,375 = 70 clientes al día"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Prueba 3 escenarios",
+      "body": [
+        "Pesimista, base y optimista.",
+        "Revisa cada mes lo real.",
+        "Incluye tu propio sueldo."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Un costo fijo y fácil de proyectar",
+      "body": "Mesifly te da menú digital en link y QR con pedidos al instante en Telegram. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
