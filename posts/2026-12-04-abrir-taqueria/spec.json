@@ -1,0 +1,79 @@
+{
+  "article_slug": "como-abrir-una-taqueria",
+  "article_url": "https://blog.mesifly.com/como-abrir-una-taqueria/",
+  "video_name": "abrir-taqueria-short.mp4",
+  "music": "dia-soleado",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "ABRIR UNA TAQUERÍA",
+      "title": "¿Cuántos tacos necesitas vender al día?",
+      "body": "5 pasos para abrir con números claros.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Elige el formato",
+      "body": [
+        "Puesto, local o food truck.",
+        "Decide inversión y permisos.",
+        "Empieza por lo más chico."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Menú de 4 a 6 tacos",
+      "body": [
+        "Un taco estrella.",
+        "Que compartan ingredientes.",
+        "Bebidas para subir el ticket."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Costea por gramos",
+      "body": [
+        "Pesa la carne de cada taco.",
+        "Comida: 25 % a 35 % del precio.",
+        "10 g de más = mucho dinero."
+      ],
+      "example": "Ejemplo: costo $0.41\nprecio $1.50 = 27 %"
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Saca tu equilibrio",
+      "body": [
+        "Fijos ÷ lo que deja cada taco.",
+        "Divídelo entre días abiertos.",
+        "Si no llegas, ajusta antes."
+      ],
+      "example": "Ejemplo: $5,258 ÷ $1.05 = 5,008\ntacos al mes ÷ 26 = 193 al día"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Ordena la hora pico",
+      "body": [
+        "Uno cobra, otro arma tacos.",
+        "Pedidos claros a cocina.",
+        "Haz un simulacro antes."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Pedidos claros desde el primer día",
+      "body": "Mesifly te da menú digital en link y QR con pedidos al instante en Telegram. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
