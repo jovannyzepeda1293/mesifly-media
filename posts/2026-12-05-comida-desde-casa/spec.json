@@ -1,0 +1,79 @@
+{
+  "article_slug": "como-vender-comida-desde-casa",
+  "article_url": "https://blog.mesifly.com/como-vender-comida-desde-casa/",
+  "video_name": "comida-desde-casa-short.mp4",
+  "music": "buen-dia",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "VENDER COMIDA DESDE CASA",
+      "title": "¿Vendes comida en casa y no ganas?",
+      "body": "5 pasos para vender con números claros.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Pregunta los permisos",
+      "body": [
+        "Cambian por país y ciudad.",
+        "Ve a tu municipio y sanidad.",
+        "Pregunta antes de vender."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Menú corto que viaje",
+      "body": [
+        "De 3 a 5 platillos.",
+        "Que aguanten el traslado.",
+        "Rota el menú cada semana."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Costea todo",
+      "body": [
+        "Ingredientes y empaque.",
+        "Suma una parte de gas y luz.",
+        "Costo ÷ 0.35 = precio."
+      ],
+      "example": "Ejemplo: costo $2.10\n÷ 0.35 = precio $6.00"
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Vende por encargo",
+      "body": [
+        "Pon una hora de corte.",
+        "Cocina solo lo vendido.",
+        "Entrega en horarios fijos."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Saca tu meta",
+      "body": [
+        "(Meta + fijos) ÷ ganancia.",
+        "Divídelo entre días de venta.",
+        "Mide cuánto ganas por hora."
+      ],
+      "example": "Ejemplo: ($600 + $60) ÷ $3.90\n= 170 porciones al mes"
+    },
+    {
+      "type": "cta",
+      "title": "Pedidos ordenados, sin perder mensajes",
+      "body": "Mesifly te da menú digital en link y QR con pedidos al instante en Telegram. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
