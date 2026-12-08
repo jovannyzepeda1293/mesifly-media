@@ -1,0 +1,79 @@
+{
+  "article_slug": "rotacion-de-mesas-en-un-restaurante",
+  "article_url": "https://blog.mesifly.com/rotacion-de-mesas-en-un-restaurante/",
+  "video_name": "rotacion-de-mesas-short.mp4",
+  "music": "paso-firme",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "ROTACIÓN DE MESAS",
+      "title": "¿Hay fila y tus mesas no se liberan?",
+      "body": "5 pasos para rotar más sin apresurar a nadie.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Saca tu rotación",
+      "body": [
+        "Grupos atendidos ÷ mesas.",
+        "Mídelo en cada turno.",
+        "Compárate semana a semana."
+      ],
+      "example": "Ejemplo: 25 grupos ÷ 10 mesas\n= rotación de 2.5"
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Mide cada etapa",
+      "body": [
+        "Cronometra 10 mesas por turno.",
+        "Pedir, comida, cuenta, pago.",
+        "Busca la espera más larga."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Menú desde que se sientan",
+      "body": [
+        "QR impreso en cada mesa.",
+        "Saluda en menos de 2 minutos.",
+        "Toma bebidas en la 1ª visita."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "La cuenta, antes",
+      "body": [
+        "Ofrécela al retirar platos.",
+        "Ten el cambio listo.",
+        "Terminal cargada a la mano."
+      ],
+      "example": "Ejemplo: 15 min menos por mesa\n= unos $1,000 más al mes"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Rota solo en hora pico",
+      "body": [
+        "Sin fila no hay venta extra.",
+        "En horas flojas, sube el ticket.",
+        "No apures la comida."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Que pidan rápido desde su mesa",
+      "body": "Mesifly te da menú digital en link y QR con pedidos al instante en Telegram. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
