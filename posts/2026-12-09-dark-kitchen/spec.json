@@ -1,0 +1,79 @@
+{
+  "article_slug": "como-abrir-una-dark-kitchen",
+  "article_url": "https://blog.mesifly.com/como-abrir-una-dark-kitchen/",
+  "video_name": "dark-kitchen-short.mp4",
+  "music": "dia-soleado",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "DARK KITCHEN",
+      "title": "¿Quieres abrir una cocina solo de delivery?",
+      "body": "5 pasos para que los números sí te den.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Comida que viaje bien",
+      "body": [
+        "Bowls, pastas, guisos, pollo.",
+        "Salsas y aderezos aparte.",
+        "Pruébala a los 25 minutos."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Menú corto",
+      "body": [
+        "Empieza con 8 a 15 productos.",
+        "Que compartan ingredientes.",
+        "Costo por platillo con gramos."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Precio con comisión",
+      "body": [
+        "Las apps cobran 15 % a 30 %.",
+        "Suma también el empaque.",
+        "Un precio por canal."
+      ],
+      "example": "Ejemplo: ticket de $15 en app\n= te quedan $5.95 por pedido"
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Ten tu canal propio",
+      "body": [
+        "Menú con link y QR, sin comisión.",
+        "Tarjeta con QR en cada bolsa.",
+        "Link en redes y en Google."
+      ],
+      "example": "Ejemplo: 40 % de pedidos directos\n= de 23 a 19 pedidos al día"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Valida antes de rentar",
+      "body": [
+        "Revisa las apps de tu zona.",
+        "Confirma permisos y uso de suelo.",
+        "Guarda 3 meses de gastos."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Pedidos directos, sin comisión",
+      "body": "Mesifly te da menú digital en link y QR con pedidos al instante en Telegram. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
