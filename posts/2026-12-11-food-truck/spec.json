@@ -1,0 +1,78 @@
+{
+  "article_slug": "como-abrir-un-food-truck",
+  "article_url": "https://blog.mesifly.com/como-abrir-un-food-truck/",
+  "video_name": "food-truck-short.mp4",
+  "music": "buen-dia",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "FOOD TRUCK",
+      "title": "¿Quieres abrir tu propio food truck?",
+      "body": "5 pasos antes de comprar el camión.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Menú corto",
+      "body": [
+        "De 5 a 8 platillos.",
+        "1 o 2 productos estrella.",
+        "Suma bebidas y un complemento."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Números primero",
+      "body": [
+        "Costo y precio por platillo.",
+        "Gastos fijos del mes.",
+        "Cuántos tickets al día necesitas."
+      ],
+      "example": "Ejemplo: $2,700 ÷ $5.40 = 500 al mes\n= 21 tickets al día para no perder"
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Permisos antes",
+      "body": [
+        "Pregunta en tu municipio.",
+        "Calle y terreno privado son distintos.",
+        "¿Piden cocina base?"
+      ]
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Prueba ubicaciones",
+      "body": [
+        "Cuenta gente a la hora de comer.",
+        "Revisa la competencia.",
+        "Arma una ruta semanal."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Fila más rápida",
+      "body": [
+        "QR grande con tu menú.",
+        "Pedidos antes de llegar.",
+        "Efectivo, tarjeta y transferencia."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Tu menú en un link y QR",
+      "body": "Con Mesifly tus clientes piden sin registrarse y recibes cada pedido al instante en Telegram. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
