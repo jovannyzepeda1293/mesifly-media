@@ -1,0 +1,78 @@
+{
+  "article_slug": "lista-de-equipo-para-restaurante",
+  "article_url": "https://blog.mesifly.com/lista-de-equipo-para-restaurante/",
+  "video_name": "equipo-restaurante-short.mp4",
+  "music": "paso-firme",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "EQUIPO PARA RESTAURANTE",
+      "title": "¿Qué equipo comprar primero?",
+      "body": "5 pasos para no gastar de más.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Empieza por tu menú",
+      "body": [
+        "Lista platillo por platillo.",
+        "¿Cómo se guarda y se cocina?",
+        "Sin frituras, no hay freidora."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Invierte en lo clave",
+      "body": [
+        "Refrigeración y cocción.",
+        "Campana de extracción.",
+        "Ahorra en mesas y sillas."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Usado, pero revisado",
+      "body": [
+        "Acero inoxidable: usado sí.",
+        "Motores y compresores: cuidado.",
+        "Pruébalo funcionando."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Aparta 10%",
+      "body": [
+        "Para instalación y flete.",
+        "Pide 3 cotizaciones.",
+        "Mide puertas y pasillos."
+      ],
+      "example": "Ejemplo: $25,000 × 10% = $2,500\nde reserva para imprevistos"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Compra en etapas",
+      "body": [
+        "Día uno: lo que exige tu menú.",
+        "3 meses: lo que acelera.",
+        "Después: lo que es comodidad."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ahorra en el menú desde el día uno",
+      "body": "Con Mesifly tu carta vive en un link y QR, la cambias sin reimprimir y recibes pedidos al instante en Telegram. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
