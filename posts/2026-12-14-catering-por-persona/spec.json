@@ -1,0 +1,78 @@
+{
+  "article_slug": "cuanto-cobrar-por-catering-por-persona",
+  "article_url": "https://blog.mesifly.com/cuanto-cobrar-por-catering-por-persona/",
+  "video_name": "catering-por-persona-short.mp4",
+  "music": "dia-soleado",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "CATERING PARA EVENTOS",
+      "title": "¿Cuánto cobrar por persona?",
+      "body": "La fórmula en 5 pasos.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Costea la comida",
+      "body": [
+        "Costo por porción con receta.",
+        "Precios de esta semana.",
+        "Suma 5% a 10% de merma."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Suma el evento",
+      "body": [
+        "Personal y horas extra.",
+        "Desechables y transporte.",
+        "Gas, hielo y rentas."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "No olvides tus fijos",
+      "body": [
+        "Renta, luz y administración.",
+        "Asigna la parte del evento.",
+        "Divide todo entre invitados."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Aplica el margen",
+      "body": [
+        "Precio = costo ÷ (1 − margen).",
+        "Para 25%: costo ÷ 0.75.",
+        "Sumar 25% NO da 25%."
+      ],
+      "example": "Ejemplo: $441 ÷ 0.75 = $588\n50 personas = $12 por persona"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Cotiza por escrito",
+      "body": [
+        "Pide 50% de anticipo.",
+        "Número final 3 días antes.",
+        "Pon fecha de vigencia."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Vende tus paquetes para eventos",
+      "body": "Con Mesifly agregas «Eventos y paquetes» a tu menú digital con precio por persona y recibes los pedidos al instante en Telegram. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
