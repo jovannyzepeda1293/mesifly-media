@@ -1,0 +1,78 @@
+{
+  "article_slug": "capacitacion-de-meseros",
+  "article_url": "https://blog.mesifly.com/capacitacion-de-meseros/",
+  "video_name": "capacitacion-meseros-short.mp4",
+  "music": "buen-dia",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "CAPACITACIÓN DE MESEROS",
+      "title": "Un mesero listo en 14 días",
+      "body": "El plan en 5 pasos.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Local y menú primero",
+      "body": [
+        "Días 1 a 3: mesas y reglas.",
+        "Que pruebe lo más pedido.",
+        "Ingredientes y alérgenos."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Observa, ayuda, solo",
+      "body": [
+        "Días 4 y 5: observa al guía.",
+        "Días 6 y 7: atiende con ayuda.",
+        "Días 8 a 13: su propia sección."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Repite cada pedido",
+      "body": [
+        "Bienvenida en menos de 1 min.",
+        "Confirma el pedido completo.",
+        "Revisa la mesa a los 2 min."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Vende sin presionar",
+      "body": [
+        "Nombra el producto concreto.",
+        "Una sugerencia por momento.",
+        "Acepta el «no» sonriendo."
+      ],
+      "example": "Ejemplo: 42 postres extra por semana\n= capacitación pagada en 1.6 semanas"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Evalúa con rúbrica",
+      "body": [
+        "Califica 1 a 3 en día 7 y 14.",
+        "34 de 42 = listo para ir solo.",
+        "Junta de 5 min cada turno."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Tu menú siempre a la mano",
+      "body": "Con Mesifly tu menú vive en un link y un QR con fotos y descripciones: tu mesero nuevo lo estudia desde su celular. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
