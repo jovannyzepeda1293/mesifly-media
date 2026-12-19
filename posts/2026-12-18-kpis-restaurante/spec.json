@@ -1,0 +1,79 @@
+{
+  "article_slug": "kpis-de-un-restaurante",
+  "article_url": "https://blog.mesifly.com/kpis-de-un-restaurante/",
+  "video_name": "kpis-restaurante-short.mp4",
+  "music": "paso-firme",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "KPIs DE UN RESTAURANTE",
+      "title": "Los 8 números que debes medir",
+      "body": "Sin ellos decides a ojo.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "TIP 1 DE 5",
+      "title": "Ventas y clientes",
+      "body": [
+        "Ventas netas: sin propinas.",
+        "Cuenta clientes siempre igual.",
+        "Revísalos cada día al cerrar."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "TIP 2 DE 5",
+      "title": "Ticket promedio",
+      "body": [
+        "Ventas netas ÷ clientes.",
+        "Súbelo con combos y bebidas.",
+        "Míralo cada semana."
+      ],
+      "example": "Ejemplo: $4,200 ÷ 600 clientes\n= $7.00 de ticket promedio"
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "TIP 3 DE 5",
+      "title": "Vigila el prime cost",
+      "body": [
+        "Costo de comida + personal.",
+        "Referencia: cerca de 60 %.",
+        "Es tu KPI más importante."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "TIP 4 DE 5",
+      "title": "Anota la merma",
+      "body": [
+        "Todo lo que se tira, con valor.",
+        "Sano: menos de 4 % de compras.",
+        "Bitácora diaria en la cocina."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "TIP 5 DE 5",
+      "title": "Tablero de los lunes",
+      "body": [
+        "Una hoja, una columna por semana.",
+        "Semáforo: verde, amarillo, rojo.",
+        "Una sola acción por semana."
+      ],
+      "example": "Ejemplo: bajar comida de 34.5 % a 31 %\n= $147 más por semana"
+    },
+    {
+      "type": "cta",
+      "title": "Tus pedidos, ya ordenados",
+      "body": "Con Mesifly tus clientes piden desde un link o QR y en tu panel ves tus productos más pedidos. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
