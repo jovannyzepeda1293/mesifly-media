@@ -1,0 +1,79 @@
+{
+  "article_slug": "como-elegir-el-local-para-un-restaurante",
+  "article_url": "https://blog.mesifly.com/como-elegir-el-local-para-un-restaurante/",
+  "video_name": "local-restaurante-short.mp4",
+  "music": "dia-soleado",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "LOCAL PARA RESTAURANTE",
+      "title": "Elige tu local con números",
+      "body": "No con corazonadas.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "TIP 1 DE 5",
+      "title": "Define a tu cliente",
+      "body": [
+        "¿Quién te compra y a qué hora?",
+        "¿En local, para llevar o domicilio?",
+        "Primero cocina, luego salón."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "TIP 2 DE 5",
+      "title": "Prueba de renta",
+      "body": [
+        "Suma renta y gastos del local.",
+        "Divide entre 8 %.",
+        "= Ventas que el local te exige."
+      ],
+      "example": "Ejemplo: $1,250 ÷ 0.08\n= $15,625 de ventas al mes"
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "TIP 3 DE 5",
+      "title": "Cuenta a la gente",
+      "body": [
+        "Solo en tus horas de venta.",
+        "Tres días, uno en fin de semana.",
+        "Mira cuántos entran al vecino."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "TIP 4 DE 5",
+      "title": "Revisa instalaciones",
+      "body": [
+        "Campana, gas, luz y drenaje.",
+        "Uso de suelo por escrito.",
+        "Pide presupuesto de obra."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "TIP 5 DE 5",
+      "title": "Compara 3 locales",
+      "body": [
+        "Misma matriz, del 1 al 5.",
+        "Pesa costo, cliente y flujo.",
+        "Pregunta por qué se fue el anterior."
+      ],
+      "example": "Ejemplo: Local A = 3.4\nLocal B = 3.9, gana B"
+    },
+    {
+      "type": "cta",
+      "title": "Prueba la zona antes de firmar",
+      "body": "Con Mesifly tu menú vive en un link y QR: repártelo en la zona y mira si llegan pedidos. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
