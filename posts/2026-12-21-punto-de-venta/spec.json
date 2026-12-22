@@ -1,0 +1,78 @@
+{
+  "article_slug": "punto-de-venta-para-restaurantes",
+  "article_url": "https://blog.mesifly.com/punto-de-venta-para-restaurantes/",
+  "video_name": "punto-de-venta-short.mp4",
+  "music": "buen-dia",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "PUNTO DE VENTA",
+      "title": "Elige tu sistema de caja sin arrepentirte",
+      "body": "Lo «gratis» puede salir caro.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "TIP 1 DE 5",
+      "title": "No es la terminal",
+      "body": [
+        "La terminal solo cobra la tarjeta.",
+        "El punto de venta registra pedidos.",
+        "Comandas, corte y reportes."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "TIP 2 DE 5",
+      "title": "Suma un año completo",
+      "body": [
+        "Mensualidad x 12.",
+        "Más comisiones por tarjeta.",
+        "Más equipo e instalación."
+      ],
+      "example": "Ejemplo: «gratis» = $3,240\nmensualidad baja = $3,202"
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "TIP 3 DE 5",
+      "title": "Que cobre sin internet",
+      "body": [
+        "Pide que desconecten la red.",
+        "Deben hacer una venta completa.",
+        "Con ticket incluido."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "TIP 4 DE 5",
+      "title": "Un usuario por persona",
+      "body": [
+        "Cada cancelación con nombre.",
+        "Permisos para descuentos.",
+        "Nada de clave compartida."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "TIP 5 DE 5",
+      "title": "Pruébalo en un turno real",
+      "body": [
+        "Con tu menú y tu impresora.",
+        "Divide un pago con propina.",
+        "Haz el corte y compáralo."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Tu menú y tu caja, conectados",
+      "body": "Con Mesifly tu menú vive en un link y QR y los pedidos te llegan al instante. Su app de caja para Windows sigue cobrando sin internet. $8 USD al mes por restaurante, sin comisión por pedido.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
