@@ -1,0 +1,80 @@
+{
+  "article_slug": "como-abrir-una-pizzeria",
+  "article_url": "https://blog.mesifly.com/como-abrir-una-pizzeria/",
+  "video_name": "pizzeria-short.mp4",
+  "music": "paso-firme",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "ABRIR UNA PIZZERÍA",
+      "title": "Haz las cuentas antes de prender el horno",
+      "body": "5 pasos con un ejemplo resuelto.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Empieza chico",
+      "body": [
+        "Para llevar o pocas mesas.",
+        "Menos renta y menos personal.",
+        "Prueba receta y números."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Menú de 6 a 10 pizzas",
+      "body": [
+        "Que compartan ingredientes.",
+        "Solo dos tamaños al inicio.",
+        "Combos para subir el ticket."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Pesa el queso",
+      "body": [
+        "Es 60% del costo de comida.",
+        "Ingredientes = 30% del precio.",
+        "Suma la caja al costo."
+      ],
+      "example": "Ejemplo: costo $2.75\nprecio $9.50 = 28.9%"
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Saca tu equilibrio",
+      "body": [
+        "Gastos fijos / lo que deja cada pizza.",
+        "Divide entre días abiertos.",
+        "¿Es realista en ese local?"
+      ],
+      "example": "Ejemplo: $5,808 / $6.30\n= 36 pizzas al día"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Horno por capacidad",
+      "body": [
+        "No lo elijas solo por precio.",
+        "Calcula pizzas por hora.",
+        "Piensa en tu viernes fuerte."
+      ],
+      "example": "Ejemplo: 4 pizzas, 8 min\n= 21 pizzas por hora"
+    },
+    {
+      "type": "cta",
+      "title": "Pedidos para llevar sin comisión",
+      "body": "Con Mesifly tus clientes piden desde un link o QR, sin registrarse, y el pedido te llega al instante por Telegram. $8 USD al mes por restaurante.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
