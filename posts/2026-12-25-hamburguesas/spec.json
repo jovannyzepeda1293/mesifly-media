@@ -1,0 +1,80 @@
+{
+  "article_slug": "como-abrir-un-negocio-de-hamburguesas",
+  "article_url": "https://blog.mesifly.com/como-abrir-un-negocio-de-hamburguesas/",
+  "video_name": "hamburguesas-short.mp4",
+  "music": "dia-soleado",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "ABRIR UNA HAMBURGUESERÍA",
+      "title": "La receta importa, los números más",
+      "body": "5 pasos con un ejemplo resuelto.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Empieza chico",
+      "body": [
+        "Casa, puesto o ventanilla.",
+        "Prueba receta y precio.",
+        "Renta cuando ya vendas."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Menú de 4 a 6",
+      "body": [
+        "Que compartan ingredientes.",
+        "Menos merma y más rapidez.",
+        "Extras con precio."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Pesa la carne",
+      "body": [
+        "Costo por gramo de todo.",
+        "Insumos = 28-35% del precio.",
+        "Suma merma y empaque."
+      ],
+      "example": "Ejemplo: costo $1.95\n/ 0.30 = precio $6.50"
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Vende el combo",
+      "body": [
+        "Papas y bebida cuestan poco.",
+        "Suben el ticket promedio.",
+        "Ofrécelo desde el día uno."
+      ],
+      "example": "Ejemplo: combo $9.50\nte deja $6.75 por pedido"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Saca tu equilibrio",
+      "body": [
+        "Gastos fijos / margen por pedido.",
+        "Hazlo antes de rentar.",
+        "Mide la carne a 71 °C."
+      ],
+      "example": "Ejemplo: $3,000 / $6.80 = 442\n/ 30 días = 15 pedidos al día"
+    },
+    {
+      "type": "cta",
+      "title": "Pedidos para llevar sin comisión",
+      "body": "Con Mesifly tus clientes piden desde un link o QR, sin registrarse, y el pedido te llega al instante por Telegram. $8 USD al mes por restaurante.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
