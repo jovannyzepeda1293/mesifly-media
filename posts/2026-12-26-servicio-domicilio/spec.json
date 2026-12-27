@@ -1,0 +1,79 @@
+{
+  "article_slug": "servicio-a-domicilio-para-restaurantes",
+  "article_url": "https://blog.mesifly.com/servicio-a-domicilio-para-restaurantes/",
+  "video_name": "servicio-domicilio-short.mp4",
+  "music": "buen-dia",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "SERVICIO A DOMICILIO",
+      "title": "Monta tu domicilio sin perder dinero",
+      "body": "5 pasos con números reales de ejemplo.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Menú que viaje bien",
+      "body": [
+        "Elige de 10 a 20 platillos.",
+        "Salsas y líquidos aparte.",
+        "Si llega mal, quítalo."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Zona de 15-20 min",
+      "body": [
+        "Mide viajes en hora pico.",
+        "Calles claras como límite.",
+        "Más lejos = comida fría."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Tu costo por entrega",
+      "body": [
+        "Repartidor + gasolina.",
+        "Suma desgaste y empaque.",
+        "Cobra envío con base en eso."
+      ],
+      "example": "Ejemplo: $2 + $0.21 + $0.15\n+ $0.10 = $2.46 por entrega"
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "¿Por viaje o fijo?",
+      "body": [
+        "Pocos pedidos: paga por viaje.",
+        "Volumen constante: fijo.",
+        "Picos: combina los dos."
+      ],
+      "example": "Ejemplo: fijo de $20 al día\nconviene desde 10 entregas"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Un solo canal",
+      "body": [
+        "Nombre, teléfono y dirección.",
+        "Revisa antes de que salga.",
+        "Cuadra el efectivo por turno."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Pedidos a domicilio sin comisión",
+      "body": "Con Mesifly tu cliente pide desde un link o QR con su dirección y el costo de envío incluido. Te llega al instante por Telegram. $8 USD al mes por restaurante.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
