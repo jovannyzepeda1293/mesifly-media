@@ -1,0 +1,80 @@
+{
+  "article_slug": "presupuesto-de-un-restaurante",
+  "article_url": "https://blog.mesifly.com/presupuesto-de-un-restaurante/",
+  "video_name": "presupuesto-restaurante-short.mp4",
+  "music": "paso-firme",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "PRESUPUESTO DE TU RESTAURANTE",
+      "title": "¿Tu mes sale bien o te enteras tarde?",
+      "body": "5 pasos para planear ventas y gastos.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Empieza por las ventas",
+      "body": [
+        "Clientes x ticket x días.",
+        "Entre semana y fin aparte.",
+        "Ajusta por temporada."
+      ],
+      "example": "Ejemplo: 20 días x 55 clientes\nx $11 = $12,100"
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Gastos en porcentaje",
+      "body": [
+        "Insumos: 28 % a 35 %.",
+        "Personal: 25 % a 35 %.",
+        "Juntos, máximo 65 %."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Tu sueldo es un gasto",
+      "body": [
+        "Ponlo antes de la utilidad.",
+        "Suma 2 % de reserva.",
+        "Así ves la ganancia real."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Planeado contra real",
+      "body": [
+        "Compara cada mes.",
+        "Mira el %, no solo dólares.",
+        "Actúa si se desvía 2 puntos."
+      ],
+      "example": "Ejemplo: gastaste menos dólares\npero insumos subieron a 33 %"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Hazlo meta diaria",
+      "body": [
+        "Venta del mes / días abiertos.",
+        "Que tu equipo la vea.",
+        "Corrige el mismo día."
+      ],
+      "example": "Ejemplo: $21,460 / 28 días\n= $766 al día"
+    },
+    {
+      "type": "cta",
+      "title": "Un gasto fijo fácil de presupuestar",
+      "body": "Mesifly es tu menú digital en un link y QR. Los pedidos te llegan al instante por Telegram y ves tus productos más pedidos. $8 USD al mes por restaurante, sin comisión.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
