@@ -1,0 +1,80 @@
+{
+  "article_slug": "food-cost-de-un-restaurante",
+  "article_url": "https://blog.mesifly.com/food-cost-de-un-restaurante/",
+  "video_name": "food-cost-short.mp4",
+  "music": "dia-soleado",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "FOOD COST DE TU RESTAURANTE",
+      "title": "¿Tu cocina gana o regala dinero?",
+      "body": "5 pasos para medir tu food cost real.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Mismas fechas siempre",
+      "body": [
+        "Elige semana o mes.",
+        "Inventario y ventas iguales.",
+        "Cuenta a la misma hora."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Calcula el food cost real",
+      "body": [
+        "Inicial + compras - final.",
+        "Divide entre ventas de comida.",
+        "Sin bebidas ni propinas."
+      ],
+      "example": "Ejemplo: $3,600 / $10,000\n= 36 %"
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Saca el teórico",
+      "body": [
+        "Costo de receta x vendidos.",
+        "Suma todos los platillos.",
+        "Divide entre ventas."
+      ],
+      "example": "Ejemplo: $2,950 / $10,000\n= 29.5 %"
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Mide la varianza",
+      "body": [
+        "Real - teórico = fuga.",
+        "Mermas, porciones o robos.",
+        "Revisa la tendencia."
+      ],
+      "example": "Ejemplo: 6.5 puntos\n= $650 perdidos a la semana"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Cierra la fuga",
+      "body": [
+        "Pesa tus porciones.",
+        "Anota todo lo que tiras.",
+        "Cobra los extras."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Cambia precios en segundos",
+      "body": "Mesifly es tu menú digital en un link y QR. Si un insumo sube, ajustas el precio o pausas el platillo al instante. $8 USD al mes por restaurante, sin comisión.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
