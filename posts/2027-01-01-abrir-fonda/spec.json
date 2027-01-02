@@ -1,0 +1,79 @@
+{
+  "article_slug": "como-abrir-una-fonda",
+  "article_url": "https://blog.mesifly.com/como-abrir-una-fonda/",
+  "video_name": "abrir-fonda-short.mp4",
+  "music": "buen-dia",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "CÓMO ABRIR UNA FONDA",
+      "title": "¿Cuántas comidas necesitas vender al día?",
+      "body": "5 pasos para abrir tu cocina económica con números.",
+      "hint": "Desliza para ver los tips"
+    },
+    {
+      "type": "step",
+      "n": "1",
+      "label": "PASO 1 DE 5",
+      "title": "Empieza chico",
+      "body": [
+        "Desde casa o para llevar.",
+        "Mide cuánto vendes al día.",
+        "Luego renta con comedor."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "2",
+      "label": "PASO 2 DE 5",
+      "title": "Menú corto y rotativo",
+      "body": [
+        "Sopa + 2 o 3 guisados.",
+        "Comparte ingredientes.",
+        "1 o 2 platos fijos."
+      ]
+    },
+    {
+      "type": "step",
+      "n": "3",
+      "label": "PASO 3 DE 5",
+      "title": "Precio con costo real",
+      "body": [
+        "Suma tortillas, agua y gas.",
+        "Incluye la merma.",
+        "No copies a la competencia."
+      ],
+      "example": "Ejemplo: costo $2.20, precio $6\n= te deja $3.80 por comida"
+    },
+    {
+      "type": "step",
+      "n": "4",
+      "label": "PASO 4 DE 5",
+      "title": "Tu punto de equilibrio",
+      "body": [
+        "Gastos fijos / lo que deja.",
+        "Divide entre días abiertos.",
+        "Calcúlalo antes de rentar."
+      ],
+      "example": "Ejemplo: $3,500 / $3.80 / 24 días\n= 39 comidas al día"
+    },
+    {
+      "type": "step",
+      "n": "5",
+      "label": "PASO 5 DE 5",
+      "title": "Cuida cada porción",
+      "body": [
+        "Usa cucharones medidos.",
+        "Guarda fondo de 2-3 meses.",
+        "Haz corte de caja diario."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Tu guisado del día en un link",
+      "body": "Mesifly es tu menú digital en un link y QR. Cambias el guisado del día desde el celular y recibes pedidos para llevar. $8 USD al mes por restaurante, sin comisión.",
+      "button": "Prueba 14 días gratis",
+      "url": "app.mesifly.com"
+    }
+  ]
+}
